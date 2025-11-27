@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Home - Flow EyeWear</title>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-body-light  fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Flow EyeWear</a>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        
+        <!-- Dark Mode Toggle Button -->
+        <li class="nav-item ms-3">
+          <button id="themeToggle" class="btn btn-outline-secondary">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+        </li>
+      </ul>
+      
+      <a class="btn btn-primary" href="login.html">Login</a>
+    </div>
+  </div>
+</nav>
+<div class="py-5 bg-light min-vh-100 d-flex align-items-center">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-5 col-lg-4">
+
+        <div class="text-center mb-5">
+          <h3 class="fw-bold text-primary">Welcome Back</h3>
+          <p class="text-muted">Log in to your account</p>
+        </div>
+
+        <form action="/login" method="POST">
+          <div class="mb-4">
+            <input type="email" class="form-control form-control-lg rounded-pill" 
+                   placeholder="Email" required>
+          </div>
+          <div class="mb-4">
+            <input type="password" class="form-control form-control-lg rounded-pill" 
+                   placeholder="Password" required>
+          </div>
+          <button type="submit" class="btn btn-dark btn-lg w-100 rounded-pill">
+            Log In
+          </button>
+        </form>
+
+        <div class="text-center mt-4">
+          <small class="text-muted-secondary">
+            Don't have an account? <a href="signup.html">Sign up</a>
+          </small>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="text-center text-lg-start bg-body-tertiary text-muted">
+  <section
+           class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom"
+  >
+  </section>
+
+  
+    <div class="container text-center text-md-start mt-5">
+      <!-- Grid row -->
+      <div class="row mt-3">
+        <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+          <!-- Content -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            <i class="fas fa-gem me-3"></i>Flow Store
+          </h6>
+        </div>
+
+        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">Products</h6>
+          <p>
+            <a href="#classicaviator" class="text-reset">Classic Aviator Sunglasses</a>
+          </p>
+          <p>
+            <a href="#cateye" class="text-reset">Lightweight Titanium Optical Frame</a>
+          </p>
+          <p>
+            <a href="#retro" class="text-reset">Blue Light Blocking Glasses</a>
+          </p>
+          <p>
+            <a href="#squaresize" class="text-reset">Oversized Women’s Sunglasses</a>
+          </p>
+        </div>
+
+        <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">Useful links</h6>
+          <p>
+            <a href="#!" class="text-reset">Pricing</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Settings</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Orders</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Help</a>
+          </p>
+        </div>
+
+        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+          <p><i class="fas fa-home me-3"></i> Ibadan, Oyo, NG</p>
+          <p>
+            <i class="fas fa-envelope me-3"></i> flowstores@example.com
+          </p>
+          <p><i class="fas fa-phone me-3"></i> + 234 456 353 88</p>
+        </div>
+      </div>
+    </div>
+
+  <div
+       class="text-center p-4"
+       style="background-color: rgba(0, 0, 0, 0.05)"
+  >
+    © 2025 Copyright:
+    <a class="text-reset fw-bold" href="https://github.com/foloflow98">Foloflow</a>
+  </div>
+</footer>
+</div>
+<!-- Your existing carousel, cards, testimonial, contact form, footer go here -->
+<!-- (Everything from <div id="carouselExampleDark"> down to the footer stays exactly the same) -->
+
+<!-- Example: keep your carousel (unchanged) -->
+<div id="carouselExampleDark" class="carousel carousel-dark slide mt-5 pt-4" data-bs-ride="carousel">
+  <!-- ... your carousel code ... -->
+</div>
+
+<!-- ... rest of your content (cards, testimonial, contact, footer) stays 100% the same ... -->
+
+<!-- Scripts at the end -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
